@@ -1,0 +1,12 @@
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\bin\Debug\net9.0\DataLayer.deps.json
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\bin\Debug\net9.0\DataLayer.dll
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\bin\Debug\net9.0\DataLayer.pdb
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\DataLayer.csproj.AssemblyReference.cache
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\DataLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\DataLayer.AssemblyInfoInputs.cache
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\DataLayer.AssemblyInfo.cs
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\DataLayer.csproj.CoreCompileInputs.cache
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\DataLayer.dll
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\refint\DataLayer.dll
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\DataLayer.pdb
+C:\Users\wsaengchan\source\Workspaces\Ampacet Legacy Tools and Applications\GobalSustain-VS2022\DataLayer\obj\Debug\net9.0\ref\DataLayer.dll
